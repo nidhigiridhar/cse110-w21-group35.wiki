@@ -1,6 +1,7 @@
 ## Linting and code style enforcement
 
-###ESLint
+### ESLint
+
 Install the extension ![ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) in VSCode to check for suspicious code.
 
 ## Code quality via tool
