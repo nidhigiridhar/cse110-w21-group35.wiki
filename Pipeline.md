@@ -22,9 +22,11 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 1. Create file.js and file.test.js
 2. Go to package.json file and add
 
-    "scripts": {
-        "test": "jest"
-    }
+    `"scripts": {`
+        `"test": "jest"`
+    `}`
+
+3. Run `npm run test`
 
 ### Tape (Jasmine)
 
