@@ -8,7 +8,15 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 
 ### Codeclimate (Sydney)
 
-### Codacy (Sydney)
+### [Codacy](https://www.codacy.com/) (Sydney)
+
+Codacy can be added to a public GitHub repositories and automatically identifies issues in code and on pull requests.
+
+1. Push to a development (non-master) branch
+2. Open a pull request
+3. Codacy Static Code Analysis will automatically comment about any found issues on the pull request 
+
+We tried Codacy on a public repository, and we liked its functionality. However, Codacy only works on public repositories, so we are awaiting a response on whether we can receive a student account as a work-around.
 
 ## Code quality via human review
 
