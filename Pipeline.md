@@ -17,6 +17,8 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 ## Unit tests via automation
 
 ### Jest (Jasmine)
+[Jest with Github Actions](https://medium.com/@trevorjperez1/add-jest-to-your-ci-cd-pipeline-with-github-actions-b369c0079173)
+
 
 ### Tape (Jasmine)
 
