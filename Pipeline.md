@@ -8,7 +8,16 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 
 ### Codeclimate (Sydney)
 
-### Codacy (Sydney)
+### [Codacy](https://www.codacy.com/) (Sydney)
+
+1. Open a pull request on a development (non-master) branch
+2. Codacy will automatically run and comment found issues on the pull request
+
+We tried Codacy on a public repository and liked its functionality. However, Codacy is not available on private repositories. We are awaiting news if we can receive a student privileges to use Codacy on a private repository.
+
+We also created a GitHub Action workflow for Codacy Coverage Report, but the action does not currently work since we cannot use Codacy on a public repository.
+
+We can also use Codacy locally since it is open source, but in this case, Codacy will not be helpful for pull requests.
 
 ## Code quality via human review
 
