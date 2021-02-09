@@ -28,6 +28,8 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 
 3. Run `npm run test`
 
+I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well.
+
 ### Tape (Jasmine)
 
 ### Ava (Jasmine)
