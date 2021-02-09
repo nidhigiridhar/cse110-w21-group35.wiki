@@ -64,8 +64,15 @@ I tried it with the test files given in the linked webpage and create a Github A
 Needed to download Tape which comes with a lot of files. Can run tests in terminal or browser. Need to install browserify to use in browser.
 [Tape for frontend testing](https://github.com/dwyl/learn-tape/blob/master/front-end-with-tape.md)
 
-### Ava (Jasmine)
+### [Ava](https://github.com/avajs/ava) (Jasmine)
+`npm init ava` to install
 
+1. Create file.js and file.test.js
+2. Go to package.json file and add
+
+    `"scripts": {`
+        `"test": "ava"`
+    `}`
 ### Cypress (Ian)
 
 ### Mocha/Chai (Ian)
