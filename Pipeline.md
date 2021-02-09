@@ -12,7 +12,7 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 2. Open a pull request on a development (non-master) branch
 3. Codacy will automatically run and comment found issues on the pull request
 
-Code Climate only works with GitHub organizations, so we cannot use this tool to comment on pull requests. However, we can use Code Cimate locally since it is open source.
+Code Climate only works with GitHub organizations, so we cannot use this tool to comment on pull requests. However, we can use Code Cimate locally since it is open source. Download the CLI [here](https://github.com/codeclimate/codeclimate).
 
 ### [Codacy](https://www.codacy.com/) (Sydney)
 
@@ -27,6 +27,14 @@ We also created a GitHub Action workflow for Codacy Coverage Report, but the act
 ## Code quality via human review
 
 ### Pull requests (Sydney)
+
+1. Push onto development branch
+2. Open a pull request with the appropriate description
+3. Add at least one reviewer to the pull request
+4. Attach the appropriate issue to the pull request
+5. Merge with the master branch when conflicts (if any) have been resolved and the code has been reviewed
+
+We will most likely use this manual method of code quality control on pull requests unless we are able student privileges through 3rd party resources.
 
 ## Unit tests via automation
 
