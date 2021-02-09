@@ -12,7 +12,7 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 2. Open a pull request on a development (non-master) branch
 3. Codacy will automatically run and comment found issues on the pull request
 
-We can also use Code Climate locally since it is open source, but in this case, Code Climate will not be helpful for pull requests.
+Code Climate only works with GitHub organizations, so we cannot use this tool to comment on pull requests. However, we can use Code Cimate locally since it is open source.
 
 ### [Codacy](https://www.codacy.com/) (Sydney)
 
