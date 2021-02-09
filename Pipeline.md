@@ -18,6 +18,8 @@ Codacy can be added to a public GitHub repositories and automatically identifies
 
 We tried Codacy on a public repository, and we liked its functionality. However, Codacy only works on public repositories, so we are awaiting a response on whether we can receive a student account as a work-around.
 
+We also create a GitHub Action workflow with Codacy Coverage Reporter, but this does not currently work since we cannot currently integrate Codacy with our private repository.
+
 ## Code quality via human review
 
 ### Pull requests (Sydney)
