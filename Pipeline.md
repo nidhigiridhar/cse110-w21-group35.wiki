@@ -50,6 +50,7 @@ We will most likely use this manual method of code quality control on pull reque
 3. Run `npm run test`
 
 I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well. Needed to download Jest which comes with a lot of node_modules.
+[Why Jest is the most popular unit testing framework](https://www.testim.io/blog/best-unit-testing-framework-for-javascript/)
 
 ### [Tape](https://github.com/dwyl/learn-tape) (Jasmine)
 
@@ -67,7 +68,7 @@ Needed to download Tape which comes with a lot of files. Can run tests in termin
 ### [Ava](https://github.com/avajs/ava) (Jasmine)
 `npm init ava` to install
 
-1. Create file.js and file.test.js
+1. Create test.js in root directory
 2. Go to package.json file and add
 
     `"scripts": {`
