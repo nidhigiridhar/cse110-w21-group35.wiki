@@ -8,17 +8,7 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 
 ### Codeclimate (Sydney)
 
-### [Codacy](https://www.codacy.com/) (Sydney)
-
-Codacy can be added to a public GitHub repositories and automatically identifies issues in code and on pull requests.
-
-1. Push to a development (non-master) branch
-2. Open a pull request
-3. Codacy Static Code Analysis will automatically comment about any found issues on the pull request 
-
-We tried Codacy on a public repository, and we liked its functionality. However, Codacy only works on public repositories, so we are awaiting a response on whether we can receive a student account as a work-around.
-
-We also create a GitHub Action workflow with Codacy Coverage Reporter, but this does not currently work since we cannot currently integrate Codacy with our private repository.
+### Codacy (Sydney)
 
 ## Code quality via human review
 
@@ -37,9 +27,20 @@ We also create a GitHub Action workflow with Codacy Coverage Reporter, but this 
 
 3. Run `npm run test`
 
-I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well.
+I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well. Needed to download Jest which comes with a lot of node_modules.
 
 ### [Tape](https://github.com/dwyl/learn-tape) (Jasmine)
+
+1. Create test directory
+    `mkdir test`
+
+2. Create file.test.js file
+
+3. Run test
+    `node test/file.test.js`
+
+Needed to download Tape which comes with a lot of files. Can run tests in terminal or browser. Need to install browserify to use in browser.
+[Tape for frontend testing](https://github.com/dwyl/learn-tape/blob/master/front-end-with-tape.md)
 
 ### Ava (Jasmine)
 
