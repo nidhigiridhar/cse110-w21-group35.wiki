@@ -49,20 +49,27 @@ We will most likely use this manual method of code quality control on pull reque
 
 3. Run `npm run test`
 
-I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well. Needed to download Jest which comes with a lot of node_modules.
+I tried it with the test files given in the linked webpage and create a Github Action workflow with it and it worked well. Needed to install Jest which comes with a lot of node_modules.
 [Why Jest is the most popular unit testing framework](https://www.testim.io/blog/best-unit-testing-framework-for-javascript/)
 
 ### [Tape](https://github.com/dwyl/learn-tape) (Jasmine)
+`npm install tape --save-dev` to install
 
 1. Create test directory
     `mkdir test`
 
-2. Create file.test.js file
+2. Go into test directory and create file.test.js file
 
-3. Run test
+3. Go to package.json file and add
+
+    `"scripts": {`
+        `"test": "tape"`
+    `}`
+
+4. Run test
     `node test/file.test.js`
 
-Needed to download Tape which comes with a lot of files. Can run tests in terminal or browser. Need to install browserify to use in browser.
+Needed to install Tape which comes with a lot of node_modules. Can run tests in terminal or browser. Need to install browserify to use in browser.
 [Tape for frontend testing](https://github.com/dwyl/learn-tape/blob/master/front-end-with-tape.md)
 
 ### [Ava](https://github.com/avajs/ava) (Jasmine)
@@ -74,6 +81,9 @@ Needed to download Tape which comes with a lot of files. Can run tests in termin
     `"scripts": {`
         `"test": "ava"`
     `}`
+
+Needed to install Ava which comes with a lot of node_modules.
+
 ### Cypress (Ian)
 
 ### Mocha/Chai (Ian)
