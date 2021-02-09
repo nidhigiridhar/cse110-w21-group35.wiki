@@ -6,29 +6,29 @@ Install the extension [ESLint](https://marketplace.visualstudio.com/items?itemNa
 
 ## Code quality via tool
 
-### Codeclimate
+### Codeclimate (Sydney)
 
-### Codacy
+### Codacy (Sydney)
 
 ## Code quality via human review
 
-### Pull requests
+### Pull requests (Sydney)
 
 ## Unit tests via automation
 
-### Jest
+### Jest (Jasmine)
 
-### Tape
+### Tape (Jasmine)
 
-### Ava
+### Ava (Jasmine)
 
-### Cypress
+### Cypress (Ian)
 
-### Mocha/Chai
+### Mocha/Chai (Ian)
 
 ## Documentation generation via automation
 
-### JSDocs
+### JSDocs (Ian)
 
 
 
