@@ -84,17 +84,36 @@ Needed to install Tape which comes with a lot of node_modules. Can run tests in 
 
 Needed to install Ava which comes with a lot of node_modules.
 
-### Cypress (Ian)
+### [Cypress](https://docs.cypress.io/guides/component-testing/introduction.html#What-is-Cypress-Component-Testing) (Ian)
+Use: unit testing with user functionality ie .click() and .type() functions
+current support: Vue and React
+strong points: good for end to end testing, built in user functions
+ 
+### [Mocha] (https://dev.to/wakeupmh/debugging-mocha-tests-in-vscode-468a) (Ian)
+Use: unit testing 
+Current support: VScode, node.js, npm and browser 
+strong points: seamless VScode integration, feature rich, simple 
 
-### Mocha/Chai (Ian)
+
+
+###[Chai](https://www.chaijs.com/) (Ian)
+Use: unit testing 
+Current support: node.js and npm
+strong points:  ... works side by side with mocha
 
 ## Documentation generation via automation
 
 ### JSDocs (Ian)
+Use: general commenting style guidelines and API to format comments into HTML 
+Current support: most IDES
+Strong points: forces clean commenting and populates HTML files for easy to read summary.  
+[wiki](https://en.wikipedia.org/wiki/JSDoc) for general info
+[jsdoc.app] (https://jsdoc.app/about-getting-started.html) more detailed reference  
 
 
 
+### [guidesmiths] (https://medium.com/guidesmiths-dev/how-to-configure-visual-studio-code-for-test-debugging-39d0d7f24d79) notes on using mocha cypress jest and Node.js in VScode
 
-
+###[codeburst] (https://codeburst.io/javascript-unit-testing-using-mocha-and-chai-1d97d9f18e71) instructions for install and general use for mocha and chai 
 
 
