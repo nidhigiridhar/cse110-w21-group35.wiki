@@ -90,23 +90,23 @@ current support: Vue and React
 strong points: good for end to end testing, built in user functions
  
 ### [Mocha] (https://dev.to/wakeupmh/debugging-mocha-tests-in-vscode-468a) (Ian)
-Use: unit testing 
-Current support: VScode, node.js, npm and browser 
-strong points: seamless VScode integration, feature rich, simple 
+* Use: unit testing 
+* Current support: VScode, node.js, npm and browser 
+* strong points: seamless VScode integration, feature rich, simple 
 
 
 
 ###[Chai](https://www.chaijs.com/) (Ian)
-Use: unit testing 
-Current support: node.js and npm
-strong points:  ... works side by side with mocha
+* Use: unit testing 
+* Current support: node.js and npm
+* strong points:  ... works side by side with mocha
 
 ## Documentation generation via automation
 
 ### JSDocs (Ian)
-Use: general commenting style guidelines and API to format comments into HTML 
-Current support: most IDES
-Strong points: forces clean commenting and populates HTML files for easy to read summary.  
+* Use: general commenting style guidelines and API to format comments into HTML 
+* Current support: most IDES
+* Strong points: forces clean commenting and populates HTML files for easy to read summary.  
 [wiki](https://en.wikipedia.org/wiki/JSDoc) for general info
 [jsdoc.app] (https://jsdoc.app/about-getting-started.html) more detailed reference  
 
