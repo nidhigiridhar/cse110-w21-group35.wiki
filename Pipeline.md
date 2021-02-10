@@ -1,3 +1,5 @@
+## [Diagram](https://miro.com/app/board/o9J_lVXXRg0=/)
+## [video](https://user-images.githubusercontent.com/60708439/107452128-87a5eb00-6afd-11eb-9b00-9190727595e1.mp4)
 ## Linting and code style enforcement
 
 ### ESLint
