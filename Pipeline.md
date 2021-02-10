@@ -85,9 +85,9 @@ Needed to install Tape which comes with a lot of node_modules. Can run tests in 
 Needed to install Ava which comes with a lot of node_modules.
 
 ### [Cypress](https://docs.cypress.io/guides/component-testing/introduction.html#What-is-Cypress-Component-Testing) (Ian)
-Use: unit testing with user functionality ie .click() and .type() functions
-current support: Vue and React
-strong points: good for end to end testing, built in user functions
+* Use: unit testing with user functionality ie .click() and .type() functions
+* current support: Vue and React
+* strong points: good for end to end testing, built in user functions
  
 ### [Mocha] (https://dev.to/wakeupmh/debugging-mocha-tests-in-vscode-468a) (Ian)
 * Use: unit testing 
@@ -96,7 +96,7 @@ strong points: good for end to end testing, built in user functions
 
 
 
-###[Chai](https://www.chaijs.com/) (Ian)
+### [Chai](https://www.chaijs.com/) (Ian)
 * Use: unit testing 
 * Current support: node.js and npm
 * strong points:  ... works side by side with mocha
