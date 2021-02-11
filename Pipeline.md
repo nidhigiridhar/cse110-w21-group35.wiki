@@ -42,7 +42,7 @@ We will most likely use this manual method of code quality control on pull reque
 
 ### [Jest](https://medium.com/@trevorjperez1/add-jest-to-your-ci-cd-pipeline-with-github-actions-b369c0079173) (Jasmine)
 `npm init -y
-npm install --save-dev jest` to instal Jest
+npm install --save-dev jest` to install Jest
 
 1. Create file.js and file.test.js
 2. Go to package.json file and add
